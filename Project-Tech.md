@@ -1,1 +1,7 @@
 # Week 1
+
+Job stories:
+Wanneer iemand met mij matcht, wil ik geïnformeerd worden, zodat ik weet dat ik ze kan berichten.
+Wanneer ik begin met het zoeken voor een match, wil ik mensen filteren, zodat ik resultaten krijg die rond mijn interesses vallen.
+Wanneer mijn profiel niet meer bij is, wil ik het aanpassen, zodat anderen geen verkeerd beeld van mij krijgen.
+Wanneer ik met iemand match, wil ik met ze chatten, zodat we elkaar beter leren kennen.
