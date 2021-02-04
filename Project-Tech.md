@@ -19,18 +19,26 @@ Wanneer ik begin met het zoeken voor een match, wil ik mensen filteren, zodat ik
 
 ## Doelgroep
 
-
+Gezonde jongvolwassenen opzoek naar een vaste relatie
 
 ## Benodigdheden
 
 * De gebruiker moet kunnen zoeken op:
+> * Geïnteresseerd in
+> > * Man
+> > * Vrouw
+> > * Iedereen
 > * Leeftijd
+> * Lengte
 > * Etniciteit
+> * Religie
 > * Woon afstand
 > * Woonplaats
 > * Interesses
+> * Hobbies
 > * Haarkleur
 > * Huidskleur
+> * Roken
 
 * De gebruiker moet passende resultaten krijgen
 
