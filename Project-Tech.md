@@ -21,8 +21,13 @@ Wanneer ik begin met het zoeken voor een match, wil ik mensen filteren, zodat ik
 
 Gezonde jongvolwassenen opzoek naar een vaste relatie
 
+## Concept
+
+Mijn concept is een filter om heel specifiek de mensen te vinden waar de gebruiker interesse in heeft
+
 ## Benodigdheden
 
+### Gebruikerseisen
 * De gebruiker moet kunnen zoeken op:
 > * Geïnteresseerd in
 > > * Man
@@ -39,10 +44,9 @@ Gezonde jongvolwassenen opzoek naar een vaste relatie
 > * Haarkleur
 > * Huidskleur
 > * Roken
-
 * De gebruiker moet passende resultaten krijgen
-
-## Concept
+### Technische eisen
+* Database met persoonlijke en profiel details
 
 ## Wireframe
 
