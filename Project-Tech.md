@@ -19,7 +19,7 @@ Wanneer ik begin met het zoeken voor een match, wil ik mensen filteren, zodat ik
 
 ## Doelgroep
 
-Hogeropgeleidde jongvolwassenen opzoek naar een vaste relatie
+Hogeropgeleidde jongvolwassenen en middeljarigen opzoek naar een vaste relatie
 
 ## Concept
 
