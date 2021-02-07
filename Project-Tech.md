@@ -45,4 +45,4 @@ Gezonde jongvolwassenen opzoek naar een vaste relatie
 ## Concept
 
 ## Wireframe
-
+![wireframe of filter feature](images/wireframe1.png)
