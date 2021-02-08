@@ -41,8 +41,6 @@ Mijn concept is een filter om heel specifiek de mensen te vinden waar de gebruik
 > * Woonplaats
 > * Interesses
 > * Hobbies
-> * Haarkleur
-> * Huidskleur
 > * Roken
 * De gebruiker moet passende resultaten krijgen
 ### Technische eisen
