@@ -4,7 +4,7 @@
 
 Making sure that foundation of a website works (HMTL & CSS) and after that is complete it's time to expand with JavaScript or other special features. This way even if the JavaScript or a special feature breaks on the client- or server-side the website is still usable because of the foundation.
 
-###Resources
+### Resources
 video2brain. (2012, 3 december). Progressive Enhancement [Video]. YouTube. https://www.youtube.com/watch?v=U38dyJhpUnA
 
 Sylvia Maguina. (2016, 26 februari). Progressive Enhancement v.s. Graceful Degradation [Video]. YouTube. https://www.youtube.com/watch?v=zhAn2fl0_A8
