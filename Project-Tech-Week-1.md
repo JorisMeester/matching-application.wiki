@@ -1,50 +1,50 @@
 # Week 1
 
-## Terminal opdracht
+## Terminal exercise
 
 Code: Sm9yaXNNZWVzdGVyCg==
 
 ## Job stories
 
-Wanneer iemand met mij matcht, wil ik geïnformeerd worden, zodat ik weet dat ik ze kan berichten.
+When somebody has a match with me, I want to be informed, so I know that I can message them.
 
-Wanneer ik begin met het zoeken voor een match, wil ik mensen filteren, zodat ik resultaten krijg die rond mijn interesses vallen.
+When I begin with searching for a people, I want to filter people, so I can get results that have my taste.
 
-Wanneer mijn profiel niet meer bij is, wil ik het aanpassen, zodat anderen geen verkeerd beeld van mij krijgen.
+When my profile is not up to date, I want to edit it, so others get the right idea about me.
 
-Wanneer ik met iemand match, wil ik met ze chatten, zodat we elkaar beter leren kennen.
+When I match with someone, I want to chat with them, so we can get to know each other.
 
 ## Gekozen job story
-Wanneer ik begin met het zoeken voor een match, wil ik mensen filteren, zodat ik resultaten krijg die rond mijn interesses vallen.
+When I begin with searching for a people, I want to filter people, so I can get results that have my taste.
 
 ## Doelgroep
 
-Hogeropgeleidde jongvolwassenen en middeljarigen (18-40 jaar) opzoek naar een vaste relatie
+Higher educated young adults and middle aged people (18-40 years old) searching for a longterm relationship.
 
 ## Concept
 
-Mijn concept is een filter om heel specifiek de mensen te vinden waar de gebruiker interesse in heeft
+My concept is a filter to set the user's specific interests and show only the people that match the filter requirements.
 
-## Benodigdheden
+## Requirement List
 
-### Gebruikerseisen
-* De gebruiker moet kunnen zoeken op:
-> * Geïnteresseerd in
-> > * Man
-> > * Vrouw
-> > * Iedereen
-> * Leeftijd
-> * Lengte
-> * Etniciteit
-> * Religie
-> * Woon afstand
-> * Woonplaats
-> * Interesses
+### User requirements
+* User's need to filter on:
+> * Interested in
+> > * Men
+> > * Women
+> > * Everyone
+> * Age
+> * Length
+> * Ethnicity
+> * Religion
+> * Live away
+> * City/Residence
+> * Interests
 > * Hobbies
-> * Roken
-* De gebruiker moet passende resultaten krijgen
-### Technische eisen
-* Database met persoonlijke en profiel details
+> * Smoking
+* The user has to get fitting results from the filter
+### Technical requirements
+* Database with personal and profile data
 
 ## Wireframe
 
