@@ -2,5 +2,5 @@
 
 ## Progressive Enhancement
 
-Er voor zorgen dat eerst de basis van de website werkt (HTML & CSS) en daarna pas hierop uitbreiden met javascript of andere speciale features. Zo zal de website nooit volledig stuk gaan zelfs al kan de client geen gebruik maken van de javascript of andere speciale features.
+Making sure that foundation of a website works (HMTL & CSS) and after that is complete it's time to expand with JavaScript or other special features. This way even if the JavaScript or a special feature breaks on the client- or server-side the website is still usable because of the foundation.
 
