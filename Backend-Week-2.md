@@ -1,5 +1,3 @@
-# Backend Week 2
-
 ## Templating Engines
 ### Pug
 Pug removes a lot of the `< >` around HTML tags. And I don't really like that, it's not clear anymore what is content and what is code. It looks like this:
