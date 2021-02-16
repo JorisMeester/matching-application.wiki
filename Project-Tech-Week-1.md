@@ -1,5 +1,3 @@
-# Week 1
-
 ## Terminal exercise
 
 Code: Sm9yaXNNZWVzdGVyCg==
