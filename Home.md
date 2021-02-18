@@ -14,3 +14,7 @@ Welcome to the matching-application wiki!
 [[Backend Week 2]]
 
 [[Frontend Week 2]]
+
+### Week 3
+
+[[Frontend Week 3]]
