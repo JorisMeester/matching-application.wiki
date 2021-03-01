@@ -1,14 +1,15 @@
-# Concept
+# Table of Contents
+## Concept
+* [[Ideas & Concept]]
+
+## Configuration
 * 
 
-# Configuration
+## Server-side
 * 
 
-# Server-side
+## Client-side
 * 
 
-# Client-side
-* 
-
-# Meta
+## Meta
 * 
