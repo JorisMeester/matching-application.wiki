@@ -1,26 +1,26 @@
 # Table of Contents
 ## Concept
-* [Ideas & Concept](https://github.com/JorisMeester/matching-application/wiki/concept)
-* [Job Stories](https://github.com/JorisMeester/matching-application/wiki/story)
-* [Requirements](https://github.com/JorisMeester/matching-application/wiki/requirements)
-* [Interface](https://github.com/JorisMeester/matching-application/wiki/interface)
-* [Design & Styling](https://github.com/JorisMeester/matching-application/wiki/design)
+* [Ideas & Concept](https://github.com/JorisMeester/matching-application/wiki/Ideas-&-Concept)
+* [Job Stories](https://github.com/JorisMeester/matching-application/wiki/Job-Stories)
+* [Requirements](https://github.com/JorisMeester/matching-application/wiki/Requirements)
+* [Interface](https://github.com/JorisMeester/matching-application/wiki/Interface)
+* [Design & Styling](https://github.com/JorisMeester/matching-application/wiki/Design-&-Styling)
 
 ## Configuration
-* [Version Control](https://github.com/JorisMeester/matching-application/wiki/git)
-* [Text Editor](https://github.com/JorisMeester/matching-application/wiki/editor)
-* [Command Line](https://github.com/JorisMeester/matching-application/wiki/cli)
-* [Coding standards](https://github.com/JorisMeester/matching-application/wiki/standards)
-* [Linters](https://github.com/JorisMeester/matching-application/wiki/linters)
-* [Deployment](https://github.com/JorisMeester/matching-application/wiki/deployment)
+* [Version Control](https://github.com/JorisMeester/matching-application/wiki/Version-Control)
+* [Text Editor](https://github.com/JorisMeester/matching-application/wiki/Text-Editor)
+* [Command Line](https://github.com/JorisMeester/matching-application/wiki/Command-Line)
+* [Coding standards](https://github.com/JorisMeester/matching-application/wiki/Coding-standards)
+* [Linters](https://github.com/JorisMeester/matching-application/wiki/Linters)
+* [Deployment](https://github.com/JorisMeester/matching-application/wiki/Deployment)
 ## Server-side
-* [Templating engine](https://github.com/JorisMeester/matching-application/wiki/templating)
-* [Database structure](https://github.com/JorisMeester/matching-application/wiki/database)
+* [Templating engine](https://github.com/JorisMeester/matching-application/wiki/Templating-engine)
+* [Database structure](https://github.com/JorisMeester/matching-application/wiki/Database-structure)
 ## Client-side
-* [JavaScript concepts](https://github.com/JorisMeester/matching-application/wiki/javascript)
-* [Component](https://github.com/JorisMeester/matching-application/wiki/component)
+* [JavaScript concepts](https://github.com/JorisMeester/matching-application/wiki/Javascript-concepts)
+* [Component](https://github.com/JorisMeester/matching-application/wiki/Component)
 
 ## Meta 
-* [Feedback](https://github.com/JorisMeester/matching-application/wiki/feedback)
-* [Progress](https://github.com/JorisMeester/matching-application/wiki/progress)
-* [Resources](https://github.com/JorisMeester/matching-application/wiki/resources)
+* [Feedback](https://github.com/JorisMeester/matching-application/wiki/Feedback)
+* [Progress](https://github.com/JorisMeester/matching-application/wiki/Progress)
+* [Resources](https://github.com/JorisMeester/matching-application/wiki/Resources)
