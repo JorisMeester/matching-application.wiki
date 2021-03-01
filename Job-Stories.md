@@ -11,4 +11,5 @@ These are the job stories I wrote for the matching application:
 ## Chosen Job Story
 Eventually I chose this job story for my project:
 * When I begin with searching for a people, I want to filter people, so I can get results that have my taste.
+
 I decided on this job story because I have mostly built CRUD applications, but I have never done something for filtering data.
