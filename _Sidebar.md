@@ -13,12 +13,17 @@
 * [Coding standards](https://github.com/JorisMeester/matching-application/wiki/Coding-standards)
 * [Linters](https://github.com/JorisMeester/matching-application/wiki/Linters)
 * [Deployment](https://github.com/JorisMeester/matching-application/wiki/Deployment)
+
 ## Server-side
 * [Templating engine](https://github.com/JorisMeester/matching-application/wiki/Templating-engine)
 * [Database structure](https://github.com/JorisMeester/matching-application/wiki/Database-structure)
+
 ## Client-side
 * [JavaScript concepts](https://github.com/JorisMeester/matching-application/wiki/Javascript-concepts)
 * [Component](https://github.com/JorisMeester/matching-application/wiki/Component)
+
+## Extra
+* [Terminal excercise](https://github.com/JorisMeester/matching-application/wiki/Terminal-excercise)
 
 ## Meta 
 * [Feedback](https://github.com/JorisMeester/matching-application/wiki/Feedback)
