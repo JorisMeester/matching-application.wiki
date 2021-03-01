@@ -1,2 +1,2 @@
-# Terminal excercise
+# Terminal exercise
 Code: Sm9yaXNNZWVzdGVyCg==
