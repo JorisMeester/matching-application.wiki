@@ -8,7 +8,7 @@
 
 ## Configuration
 * [Version Control](https://github.com/JorisMeester/matching-application/wiki/Version-Control) (leeg)
-* [Text Editor](https://github.com/JorisMeester/matching-application/wiki/Text-Editor)
+* [Text Editor](https://github.com/JorisMeester/matching-application/wiki/Text-Editor) (inleiden)
 * [Command Line](https://github.com/JorisMeester/matching-application/wiki/Command-Line) (leeg)
 * [Coding standards](https://github.com/JorisMeester/matching-application/wiki/Coding-standards) (leeg)
 * [Linters](https://github.com/JorisMeester/matching-application/wiki/Linters) (inleiden)
