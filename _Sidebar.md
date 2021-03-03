@@ -25,9 +25,9 @@
 * [Component](https://github.com/JorisMeester/matching-application/wiki/Component) (leeg)
 
 ## Extra
-* [Terminal excercise](https://github.com/JorisMeester/matching-application/wiki/Terminal-exercise)
+* [Terminal excercise](https://github.com/JorisMeester/matching-application/wiki/Terminal-exercise) (inleiden)
 
 ## Meta 
-* [Feedback](https://github.com/JorisMeester/matching-application/wiki/Feedback)
-* [Progress](https://github.com/JorisMeester/matching-application/wiki/Progress)
-* [Resources](https://github.com/JorisMeester/matching-application/wiki/Resources)
+* [Feedback](https://github.com/JorisMeester/matching-application/wiki/Feedback) (inleiden & aanvullen)
+* [Progress](https://github.com/JorisMeester/matching-application/wiki/Progress) (leeg)
+* [Resources](https://github.com/JorisMeester/matching-application/wiki/Resources) (leeg)
