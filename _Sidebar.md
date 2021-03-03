@@ -20,6 +20,7 @@
 
 ## Client-side
 * [Progressive Enhancement](https://github.com/JorisMeester/matching-application/wiki/Progressive-Enhancement)
+* [Scope & Context](https://github.com/JorisMeester/matching-application/wiki/Scope-&-Context)
 * [Code Plan](https://github.com/JorisMeester/matching-application/wiki/Code-Plan)
 * [Component](https://github.com/JorisMeester/matching-application/wiki/Component)
 
