@@ -19,9 +19,8 @@
 * [Database structure](https://github.com/JorisMeester/matching-application/wiki/Database-structure)
 
 ## Client-side
-### Frontend Desk research
 * [Progressive Enhancement](https://github.com/JorisMeester/matching-application/wiki/Progressive-Enhancement)
-
+* [Code Plan](https://github.com/JorisMeester/matching-application/wiki/Code-Plan)
 * [Component](https://github.com/JorisMeester/matching-application/wiki/Component)
 
 ## Extra
