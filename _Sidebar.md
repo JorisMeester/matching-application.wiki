@@ -2,7 +2,7 @@
 ## Concept
 * [Ideas & Concept](https://github.com/JorisMeester/matching-application/wiki/Ideas-&-Concept) (aanvullen)
 * [Job Stories](https://github.com/JorisMeester/matching-application/wiki/Job-Stories)
-* [Requirements](https://github.com/JorisMeester/matching-application/wiki/Requirements) (inleiden)
+* [Requirements](https://github.com/JorisMeester/matching-application/wiki/Requirements)
 * [Interface](https://github.com/JorisMeester/matching-application/wiki/Interface) (inleiden)
 * [Design & Styling](https://github.com/JorisMeester/matching-application/wiki/Design-&-Styling) (leeg)
 
