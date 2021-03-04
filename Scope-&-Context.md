@@ -1,4 +1,5 @@
 # Scope & Context
+On this page I will explain what scope and context is within JavaScript, they both determine the range of accessibility within code for variables or objects.
 
 ## Scope
 This is the scope of where the variables can be used inside or outside functions.
