@@ -20,7 +20,7 @@
 
 ## Client-side
 * [Progressive Enhancement](https://github.com/JorisMeester/matching-application/wiki/Progressive-Enhancement) (aanvullen)
-* [Scope & Context](https://github.com/JorisMeester/matching-application/wiki/Scope-&-Context) (inleiden)
+* [Scope & Context](https://github.com/JorisMeester/matching-application/wiki/Scope-&-Context)
 * [Code Plan](https://github.com/JorisMeester/matching-application/wiki/Code-Plan) (leeg)
 * [Component](https://github.com/JorisMeester/matching-application/wiki/Component) (leeg)
 
