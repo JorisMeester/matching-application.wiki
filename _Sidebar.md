@@ -30,4 +30,4 @@
 ## Meta 
 * [Feedback](https://github.com/JorisMeester/matching-application/wiki/Feedback) (inleiden & aanvullen)
 * [Progress](https://github.com/JorisMeester/matching-application/wiki/Progress) (leeg)
-* [Resources](https://github.com/JorisMeester/matching-application/wiki/Resources) (leeg)
+* [Resources](https://github.com/JorisMeester/matching-application/wiki/Resources) (apa maken)
