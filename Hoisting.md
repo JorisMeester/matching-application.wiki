@@ -1,7 +1,7 @@
 # Hoisting
 This means that even though the written code declares the variable later in the code, JavaScript already has declared all variables.
 
-##Example
+## Example
 The code that is written:
 ```js
 console.log(name);
