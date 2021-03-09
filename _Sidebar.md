@@ -23,7 +23,7 @@
 * [Component](https://github.com/JorisMeester/matching-application/wiki/Component) (leeg)
 
 ## Frontend findings
-* [Front-end Week 1: Progressive Enhancement Findings](https://github.com/JorisMeester/matching-application/wiki/Progressive-Enhancement) (aanvullen)
+* [Front-end Week 1: Progressive Enhancement Findings](https://github.com/JorisMeester/matching-application/wiki/Progressive-Enhancement)
 * [Front-end Week 2: Scope & Context Findings](https://github.com/JorisMeester/matching-application/wiki/Scope-&-Context)
 * [Front-end Week 4: Hoisting Findings](https://github.com/JorisMeester/matching-application/wiki/Hoisting)
 * [Front-end Week 4: Closure Findings](https://github.com/JorisMeester/matching-application/wiki/Closure)
