@@ -22,3 +22,5 @@ background-color: green;
 video2brain. (2012, December 3). Progressive Enhancement [Video]. YouTube. https://www.youtube.com/watch?v=U38dyJhpUnA
 
 Sylvia Maguina. (2016, February 26). Progressive Enhancement v.s. Graceful Degradation [Video]. YouTube. https://www.youtube.com/watch?v=zhAn2fl0_A8
+
+In HTML, how can I have text that is only accessible for screen readers (i.e. for blind people)? (2014, September 25). Stack Overflow. https://stackoverflow.com/questions/26032089/in-html-how-can-i-have-text-that-is-only-accessible-for-screen-readers-i-e-fo/26032207#26032207
