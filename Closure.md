@@ -1,5 +1,5 @@
 # Closure
-JavaScript functions can have closures, this means that the variables, values and functions inside a function are enclosed and they can only be read or manipulated within the scope of a function. 
+JavaScript functions can have closures, this means that the variables, values and functions inside a function are enclosed and they can only be read or manipulated within the scope of a function (inside of it's own 'bubble'). 
 
 ```js
 function saySomething (){
@@ -39,6 +39,7 @@ let robertsKnowledge = 100;
 
 function readBook (pagesAmount, knowledge){
     //inside of this function a parameter is given read and can be changed
+    //and even though the knowledge variable is being changed here, the next time this function is used the variable's change in the last use won't affect it's value here
     knowledge = Math.round(pagesAmount / 10) + knowledge;
     return knowledge;
 }
