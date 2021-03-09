@@ -50,3 +50,8 @@ readBook(100, robertsKnowledge);
 console.log(robertsKnowledge);
 //output: 110
 ```
+
+### Resources
+The Coding Train. (2015, December 4). 9.6: JavaScript Closure - p5.js Tutorial [Video]. YouTube. https://www.youtube.com/watch?v=-jysK0nlz7A
+
+techsith. (2015, November 18). Javascript Closure tutorial ( Closures Explained ) [Video]. YouTube. https://www.youtube.com/watch?v=71AtaJpJHw0
