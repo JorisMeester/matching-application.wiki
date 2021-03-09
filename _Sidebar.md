@@ -19,10 +19,12 @@
 * [Database structure](https://github.com/JorisMeester/matching-application/wiki/Database-structure) (leeg)
 
 ## Client-side
-* [Progressive Enhancement](https://github.com/JorisMeester/matching-application/wiki/Progressive-Enhancement) (aanvullen)
-* [Scope & Context](https://github.com/JorisMeester/matching-application/wiki/Scope-&-Context)
 * [Code Plan](https://github.com/JorisMeester/matching-application/wiki/Code-Plan) (leeg)
 * [Component](https://github.com/JorisMeester/matching-application/wiki/Component) (leeg)
+
+## Frontend findings
+* [Front-end Week 1: Progressive Enhancement Findings](https://github.com/JorisMeester/matching-application/wiki/Progressive-Enhancement) (aanvullen)
+* [Front-end Week 2: Scope & Context Findings](https://github.com/JorisMeester/matching-application/wiki/Scope-&-Context)
 
 ## Extra
 * [Terminal excercise](https://github.com/JorisMeester/matching-application/wiki/Terminal-exercise) (inleiden)
