@@ -1,10 +1,20 @@
 # Hoisting
+This means that even though the written code declares the variable later in the code, JavaScript already has declared all variables.
 
 ##Example
-This is the code that is written:
+The code that is written:
 ```js
-console.log(name)
+console.log(name);
 //Output: name is undefined
 
 var name = "Joris";
+```
+
+How the code is being read:
+```js
+var name;
+console.log(name);
+//Output: name is undefined
+
+name = "Joris";
 ```
