@@ -1,6 +1,6 @@
 # Table of Contents
 ## Concept
-* [Ideas & Concept](https://github.com/JorisMeester/matching-application/wiki/Ideas-&-Concept) (aanvullen)
+* [Ideas & Concept](https://github.com/JorisMeester/matching-application/wiki/Ideas-&-Concept)
 * [Job Stories](https://github.com/JorisMeester/matching-application/wiki/Job-Stories)
 * [Requirements](https://github.com/JorisMeester/matching-application/wiki/Requirements)
 * [Interface](https://github.com/JorisMeester/matching-application/wiki/Interface) (inleiden)
