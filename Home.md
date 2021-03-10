@@ -1,6 +1,6 @@
 Welcome to the matching-application wiki! Please select a topic from the Table of Contents.
 
-## About this wiki
+## About this wiki and project
 For a schoolproject for the education Communication and Multimedia Design at Amsterdam University of Applied Sciences we had to build a matching application feature, during the project and courses we had to learn about different topics like:
 * Designing and developing
 * Working with version control (Git and GitHub)
