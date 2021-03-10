@@ -29,7 +29,7 @@
 * [Front-end Week 4: Closure Findings](https://github.com/JorisMeester/matching-application/wiki/Closure)
 
 ## Extra
-* [Terminal excercise](https://github.com/JorisMeester/matching-application/wiki/Terminal-exercise) (inleiden)
+* [Terminal excercise](https://github.com/JorisMeester/matching-application/wiki/Terminal-exercise)
 
 ## Meta 
 * [Feedback](https://github.com/JorisMeester/matching-application/wiki/Feedback) (inleiden & aanvullen)
