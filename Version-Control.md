@@ -16,4 +16,8 @@ When changes are made in the remote repository your repository is linked to you 
 `git push https://website.com/linktomyremoterepo.git`
 When you have made changes to the files and want to back it up use `commit` to first backup locally and after that `push` to send the changes to the remote repository so it's also backed up online.
 
+## GitHub
+This is an online platform that hosts remote repositories. Many developers back their code up on GitHub, since GitHub is a website you can also manage your repository with a GUI (graphical) instead of CLI (commands in terminal). A lot of open-sources applications are also shared on GitHub. Since GitHub is really popular there are many plugins for applications to link with a GitHub remote repository without having to use CLI.
+
+### Resources
 Atlassian. (n.d.). Git Remote | Atlassian Git Tutorial. Retrieved 10 March 2021, from https://www.atlassian.com/git/tutorials/syncing
