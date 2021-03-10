@@ -17,3 +17,7 @@ It has many details the user can enter like:
 * Religion
 * Place of living (residence)
 * Hobbies
+
+It also has features like:
+* Default form values of the current set detail, so that users don't have to fill the same form every time they want to update their profile.
+* Some serverside validation for forms
