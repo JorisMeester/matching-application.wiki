@@ -1,5 +1,5 @@
 # Job Stories
-For this project we had to write some job stories for the features that the user needs.
+For this project we had to write some job stories for the possible features that the user needs and choose one to develop that feature.
 
 **These are the job stories I wrote for the matching application:**
 * When somebody has a match with me, I want to be informed, so I know that I can message them.
