@@ -6,7 +6,7 @@ Making sure that foundation of a website works (HMTL & CSS) and after that is co
 Nobody knows what kind of user the clients are or what kind of device they use, maybe an old computer, an outdated browser or maybe they're blind. Having good Progressive Enhancement for your website makes sure that the base works on as many devices and/or users as possible.
 
 ## For HTML
-HTML is the base, if it doesn't exist the website doesn't exist. It's important that the HTML is written semantically correct and doesn't require any or almost no CSS or JavaScript to be used. Screenreaders for blind users don't read any CSS, so always have a `aria-label` within the HTML element that tells what's going on instead of putting in a `div` that changes color but doesn't have any `aria-label` inside to tell the blind user. And always fill an `alt` attribute inside an `<img>` element to explain what the image is all about.
+HTML is the base, if it doesn't exist the website doesn't exist. It's important that the HTML is written semantically correct and doesn't require any or almost no CSS or JavaScript to be used. Screenreaders for blind users don't read most CSS, so always have a `aria-label` within the HTML element that tells what's going on instead of putting in a `div` that changes color but doesn't have any `aria-label` inside to tell the blind user. And always fill an `alt` attribute inside an `<img>` element to explain what the image is all about.
 To do this simply put a word in the `aria-label` tag for the blind who use screenreaders:
 ```html
 <div class="traffic-light" aria-label="green"></div>
