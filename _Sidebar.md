@@ -9,7 +9,7 @@
 ## Configuration
 * [Version Control](https://github.com/JorisMeester/matching-application/wiki/Version-Control)
 * [Text Editor](https://github.com/JorisMeester/matching-application/wiki/Text-Editor)
-* [Command Line](https://github.com/JorisMeester/matching-application/wiki/Command-Line) (leeg)
+* [Command Line](https://github.com/JorisMeester/matching-application/wiki/Command-Line)
 * [Coding standards](https://github.com/JorisMeester/matching-application/wiki/Coding-standards) (leeg)
 * [Linters](https://github.com/JorisMeester/matching-application/wiki/Linters) (inleiden)
 * [Deployment](https://github.com/JorisMeester/matching-application/wiki/Deployment) (leeg)
