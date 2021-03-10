@@ -1,4 +1,5 @@
 # Version Control
+Version control is mostly used by developers to back up and share versions of software. It's possible to go back to previous if something goes wrong during development. It is a must for big development teams to use version control for projects.
 
 ## Git
 Is software that tracks changes to files within a directory (repository), these files can be saved in multiple places so that backups are always available. It mostly used by development teams to share code and makes sure that things don't become a mess. And if it does become a mess there's always a backup ready for every step that changes took place, this way nothing gets lost. Git is used in the terminal with commands, there are also GUI alternatives.
