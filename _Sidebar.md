@@ -32,6 +32,6 @@
 * [Terminal excercise](https://github.com/JorisMeester/matching-application/wiki/Terminal-exercise)
 
 ## Meta 
-* [Feedback](https://github.com/JorisMeester/matching-application/wiki/Feedback) (inleiden & aanvullen)
+* [Feedback](https://github.com/JorisMeester/matching-application/wiki/Feedback)
 * [Progress](https://github.com/JorisMeester/matching-application/wiki/Progress) (leeg)
-* [Resources](https://github.com/JorisMeester/matching-application/wiki/Resources) (apa maken)
+* [Resources](https://github.com/JorisMeester/matching-application/wiki/Resources)
