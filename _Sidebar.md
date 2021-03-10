@@ -15,7 +15,7 @@
 * [Deployment](https://github.com/JorisMeester/matching-application/wiki/Deployment) (leeg)
 
 ## Server-side
-* [Templating engine](https://github.com/JorisMeester/matching-application/wiki/Templating-engine) (inleiden)
+* [Templating engine](https://github.com/JorisMeester/matching-application/wiki/Templating-engine)
 * [Database structure](https://github.com/JorisMeester/matching-application/wiki/Database-structure) (leeg)
 
 ## Client-side
