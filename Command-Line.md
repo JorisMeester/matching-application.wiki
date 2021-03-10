@@ -33,3 +33,6 @@ Here are some basic commands for the Linux terminal:
 `~$ rmdir yourFolder` deletes the given folder.
 
 `~$ rm schoonMoeder.png` deletes the given file.
+
+### Resources
+The Linux command line for beginners. (n.d.). Ubuntu. Retrieved 10 March 2021, from https://ubuntu.com/tutorials/command-line-for-beginners
