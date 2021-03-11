@@ -19,7 +19,20 @@ I just installed ESLint and tried it on my index.js file, it found 5 errors and 
 ## Formatters
 Formatters are mostly used for setting code right. So if there's a wrong indent, there's a space missing or a space too much it adds/removes these to make it look more clear for most programmers.
 
-I use CSS Formatter, an Extension for VS Code. For HTML and JS I use the default VS Code formatter.
+HTML before format:
+```
+<div>
+<p>text
+</p><div>
+```
+
+HTML after format:
+```
+<div>
+    <p>text</p>
+<div>
+```
+I use CSS Formatter for my CSS, this is an Extension for VS Code. For HTML and JS I use the default VS Code formatter.
 
 ## Resources
 Getting Started with ESLint. (n.d.). ESLint - Pluggable JavaScript Linter. Retrieved 11 March 2021, from https://eslint.org/docs/user-guide/getting-started
