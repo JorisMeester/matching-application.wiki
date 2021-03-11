@@ -23,14 +23,14 @@ HTML before format:
 ```
 <div>
 <p>text
-</p><div>
+</p></div>
 ```
 
 HTML after format:
 ```
 <div>
     <p>text</p>
-<div>
+</div>
 ```
 I use CSS Formatter for my CSS, this is an Extension for VS Code. For HTML and JS I use the default VS Code formatter.
 
