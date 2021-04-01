@@ -1,26 +1,24 @@
 # Progressive Enhancement
 
-Making sure that foundation of a website works (HMTL & CSS) and after that is complete it's time to expand with JavaScript or other special features. This way even if the JavaScript or a special feature breaks on the client- or server-side the website is still usable because of the foundation.
+Making sure that foundation of a website works (HMTL) and after that is complete it's time to expand with CSS and JavaScript. This way even if the CSS and JavaScript breaks on the client- or server-side because of outdated hardware, software or some browser extension, the website is still usable because it's is progressively enhanced.
 
 ## Why make something Progressive Enhanced
-Nobody knows what kind of user the clients are or what kind of device they use, maybe an old computer, an outdated browser or maybe they're blind. Having good Progressive Enhancement for your website makes sure that the base works on as many devices and/or users as possible.
+Nobody knows what kind of user the clients are or what kind of device they use, maybe an old computer, an outdated browser or maybe they're blind. Having good Progressive Enhancement for your website makes sure that the base works on as many devices and/or users as possible. It makes sure that even when the project gets more advanced and/or complicated code along the way the foundation is still rock-solid. An extra bonus is that good Progressive Enhancement and semantic code boosts the Search Engine Optimization of your website, so your website gets more prioritization on a search engine like Google.
 
-## For HTML
-HTML is the base, if it doesn't exist the website doesn't exist. It's important that the HTML is written semantically correct and doesn't require any or almost no CSS or JavaScript to be used. Screenreaders for blind users don't read most CSS, so always have a `aria-label` within the HTML element that tells what's going on instead of putting in a `div` that changes color but doesn't have any `aria-label` inside to tell the blind user. And always fill an `alt` attribute inside an `<img>` element to explain what the image is all about.
-To do this simply put a word in the `aria-label` tag for the blind who use screenreaders:
-```html
-<div class="traffic-light" aria-label="green"></div>
-```
-And give it a green color with CSS for most users:
-```css
-.traffic-light {
-background-color: green;
-}
-```
+## Prioritization and layers:
+### 1. HTML, the base
+HTML is the base, if it doesn't exist the website doesn't exist. It's important that the HTML is written semantically correct and doesn't require any CSS or JavaScript to function. There are many ways HTML on it's own can create a functional experience for many users (like blind people, bots or something outdated) with special tags and attributes. Some examples are: `alt` for describing pictures, `aria-label` for describing visual content to blind people, `required` in `<input>` tags for some client-side validation.
 
+### 2. CSS, the styling
+CSS is meant for styling purposes. When you look at HTML on it's own, it works... but looks kind of old and not very attractive and clean. That's why CSS can help users that rely on their sight for interaction feel more comfortable if done right. When something of the HTML looks a bit jarring for visual users you can set it aside in a place where the user can't see it with CSS like `position: absolute` and `margin-left: -999em`. This way other non-visual users or bots can use the base, because the HTML code is still there alive and kicking.
+
+### 3. JS, manipulation when needed
+rJS 
 ### Resources
 video2brain. (2012, December 3). Progressive Enhancement [Video]. YouTube. https://www.youtube.com/watch?v=U38dyJhpUnA
 
 Sylvia Maguina. (2016, February 26). Progressive Enhancement v.s. Graceful Degradation [Video]. YouTube. https://www.youtube.com/watch?v=zhAn2fl0_A8
 
-In HTML, how can I have text that is only accessible for screen readers (i.e. for blind people)? (2014, September 25). Stack Overflow. https://stackoverflow.com/questions/26032089/in-html-how-can-i-have-text-that-is-only-accessible-for-screen-readers-i-e-fo/26032207#26032207
+Dwyer, S. (2009, April 22). Progressive Enhancement: What It Is, And How To Use It? Smashing Magazine. https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
+
+Wikipedia contributors. (2021, February 8). Progressive enhancement. Wikipedia. https://en.wikipedia.org/wiki/Progressive_enhancement
