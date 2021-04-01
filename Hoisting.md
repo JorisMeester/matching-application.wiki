@@ -30,6 +30,6 @@ let name = "Joris";
 Or just make sure you declare variables in your code before you assign them.
 
 ### Resources
-5-Minute Web Dev. (2018, January 29). Hoisting in JavaScript Explained in (About) 5 Minutes [Video]. YouTube. https://www.youtube.com/watch?v=AplVrrwY1TI
+* 5-Minute Web Dev. (2018, January 29). Hoisting in JavaScript Explained in (About) 5 Minutes [Video]. YouTube. https://www.youtube.com/watch?v=AplVrrwY1TI
 
-Colt Steele. (2018, December 6). WTF Is JavaScript Variable Hoisting [Video]. YouTube. https://www.youtube.com/watch?v=j-9_15QBW2s
+* Colt Steele. (2018, December 6). WTF Is JavaScript Variable Hoisting [Video]. YouTube. https://www.youtube.com/watch?v=j-9_15QBW2s
