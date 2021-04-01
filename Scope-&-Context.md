@@ -67,10 +67,10 @@ console.log(this.name)
 
 
 ### Resources
-Morr, R. (2013, August 16). Understanding Scope and Context in JavaScript | Ryan Morr. RyannMorr.Com. http://ryanmorr.com/understanding-scope-and-context-in-javascript/
+* Morr, R. (2013, August 16). Understanding Scope and Context in JavaScript | Ryan Morr. RyannMorr.Com. http://ryanmorr.com/understanding-scope-and-context-in-javascript/
 
-Grammar and types - JavaScript | MDN. (2021, February 19). MDN Web Docs. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types
+* Grammar and types - JavaScript | MDN. (2021, February 19). MDN Web Docs. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types
 
-TheLQ. (2013, July 11). When and for what purposes should the const keyword be used in C for variables? Software Engineering Stack Exchange. https://softwareengineering.stackexchange.com/questions/204500/when-and-for-what-purposes-should-the-const-keyword-be-used-in-c-for-variables/204511#204511
+* TheLQ. (2013, July 11). When and for what purposes should the const keyword be used in C for variables? Software Engineering Stack Exchange. https://softwareengineering.stackexchange.com/questions/204500/when-and-for-what-purposes-should-the-const-keyword-be-used-in-c-for-variables/204511#204511
 
-this - JavaScript | MDN. (2021, February 19). MDN Web Docs. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this
+* this - JavaScript | MDN. (2021, February 19). MDN Web Docs. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this
