@@ -5,6 +5,8 @@ Making sure that foundation of a website works (HMTL) and after that is complete
 ## Why make something Progressive Enhanced
 Nobody knows what kind of user the clients are or what kind of device they use, maybe an old computer, an outdated browser or maybe they're blind. Having good Progressive Enhancement for your website makes sure that the base works on as many devices and/or users as possible. It makes sure that even when the project gets more advanced and/or complicated code along the way the foundation is still rock-solid. An extra bonus is that good Progressive Enhancement and semantic code boosts the Search Engine Optimization of your website, so your website gets more prioritization on a search engine like Google.
 
+![Example for Progressive Enhancement with a house](https://github.com/JorisMeester/matching-application/blob/main/images/progressive-enhancement.png)
+
 ## Prioritization and layers:
 ### 1. HTML, the base
 HTML is the base, if it doesn't exist the website doesn't exist. It's important that the HTML is written semantically correct and doesn't require any CSS or JavaScript to function. There are many ways HTML on it's own can create a functional experience for many users (like blind people, bots or something outdated) with special tags and attributes. Some examples are: `alt` for describing pictures, `aria-label` for describing visual content to blind people, `required` in `<input>` tags for some client-side validation.
