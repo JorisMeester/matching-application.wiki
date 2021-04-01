@@ -18,10 +18,10 @@ CSS is meant for styling purposes. When you look at HTML on it's own, it works..
 JS is for some extra enhancement in usability for features of a page. For example using AJAX to GET or POST data so the page doesn't have to reload, making the experience more seamless and complete. But when the JS isn't there the user can still use a HTML link to GET or a form to POST the data.
 
 ### Resources
-video2brain. (2012, December 3). Progressive Enhancement [Video]. YouTube. https://www.youtube.com/watch?v=U38dyJhpUnA
+* video2brain. (2012, December 3). Progressive Enhancement [Video]. YouTube. https://www.youtube.com/watch?v=U38dyJhpUnA
 
-Sylvia Maguina. (2016, February 26). Progressive Enhancement v.s. Graceful Degradation [Video]. YouTube. https://www.youtube.com/watch?v=zhAn2fl0_A8
+* Sylvia Maguina. (2016, February 26). Progressive Enhancement v.s. Graceful Degradation [Video]. YouTube. https://www.youtube.com/watch?v=zhAn2fl0_A8
 
-Dwyer, S. (2009, April 22). Progressive Enhancement: What It Is, And How To Use It? Smashing Magazine. https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
+* Dwyer, S. (2009, April 22). Progressive Enhancement: What It Is, And How To Use It? Smashing Magazine. https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
 
-Wikipedia contributors. (2021, February 8). Progressive enhancement. Wikipedia. https://en.wikipedia.org/wiki/Progressive_enhancement
+* Wikipedia contributors. (2021, February 8). Progressive enhancement. Wikipedia. https://en.wikipedia.org/wiki/Progressive_enhancement
