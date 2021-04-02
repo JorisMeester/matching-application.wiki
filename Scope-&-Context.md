@@ -125,7 +125,6 @@ person.fullName.apply(yoursTruly, ['Drawing', 'Training']);
 // output: 'Joris Meester loves Drawing and Training'
 ```
 
-
 ### Resources
 * Morr, R. (2013, August 16). Understanding Scope and Context in JavaScript | Ryan Morr. RyannMorr.Com. http://ryanmorr.com/understanding-scope-and-context-in-javascript/
 
