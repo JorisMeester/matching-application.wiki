@@ -46,7 +46,7 @@ Why use `const` over `let` and `var` if you can't change it:
 This is the value of the `this` keyword which references the object of that part of the code. When you write code in a method of an object and use `this` it uses the object where the method is based in. When you use `this` outside of a created object it uses the global context or the `window` object. If `this` is used in a _strict_ function it won't reference a object so the value becomes `undefined`.
 
 Example
-```
+```js
 const giveName = {
   name: "Johnny",
   func: function() {
@@ -61,8 +61,68 @@ console.log(giveName.func());
 // output: "Johnny"
 
 // the this below is referencing the window object
-console.log(this.name)
+console.log(this.name);
 // output: "Donny"
+```
+
+### `'use strict';` and `this` in a function
+When you use strict mode and use `this` in a function that is called by the window object it will become `undefined` instead of the referencing the window object. It has to be defined within a function that is called by an object other than window to return the object.
+```js
+'use strict';
+function returnWhatNow() {
+  return this;
+}
+
+console.log(returnWhatNow);
+// output: undefined
+```
+
+### `this` in an arrow function
+In a arrow function `this` behaves different than in a normal function, it will reference the owner object and not the object that called the function.
+
+Here is the difference:
+```js
+
+//normal function
+function thisIsTheCaller() {
+  console.log(this);
+}
+
+document.querySelector('#button-that-logs-caller').addEventListener('click', thisIsTheCaller);
+// When this button is pressed the caller is the output: <button id="button-that-logs-caller">console.log(me)!</button>
+
+//arrow function
+thisIsTheOwner = () => {
+  console.log(this);
+}
+
+document.querySelector('#button-that-logs-owner').addEventListener('click', thisIsTheOwner);
+// When this button is pressed the owner of the arrow function is the output: Window {window: Window, self: Window, document: document, ...}
+```
+
+### `call()` and `apply()`
+These are methods that can be used to write a method that is used on multiple objects, it will cause `this` to reference the other object that was given as the first parameter. The 2 methods differ slightly, `call()` expects arguments separately and `apply()` expects them in an array.
+
+Example
+```js
+var fullNameAndHobby = {
+  fullName: function(firstHobby, secondHobby) {
+    console.log(this.firstName + ' ' + this.lastName + ' loves ' + firstHobby + ' and ' + secondHobby;)
+    //this will reference the object that was given as the first parameter of call() or apply()
+    //the two hobby parameters will get the value of the arguments that were placed after the given object in the call() and apply() method
+  }
+}
+
+var yoursTruly = {
+  firstName: 'Joris',
+  lastName: 'Meester'
+}
+
+person.fullName.call(yoursTruly, 'Drawing', 'Training');
+// output: 'Joris Meester loves Drawing and Training'
+
+person.fullName.apply(yoursTruly, ['Drawing', 'Training']);
+// output: 'Joris Meester loves Drawing and Training'
 ```
 
 
@@ -74,3 +134,7 @@ console.log(this.name)
 * TheLQ. (2013, July 11). When and for what purposes should the const keyword be used in C for variables? Software Engineering Stack Exchange. https://softwareengineering.stackexchange.com/questions/204500/when-and-for-what-purposes-should-the-const-keyword-be-used-in-c-for-variables/204511#204511
 
 * this - JavaScript | MDN. (2021, February 19). MDN Web Docs. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this
+
+* JavaScript ‘use strict’. (n.d.). W3Schools. Retrieved 2 April 2021, from https://www.w3schools.com/js/js_strict.asp
+
+* JavaScript Arrow Function. (n.d.). W3Schools. Retrieved 2 April 2021, from https://www.w3schools.com/js/js_arrow_function.asp
